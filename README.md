@@ -220,4 +220,4 @@ The launcher's **Create bug report** button collects most of this automatically.
 </div>
 
 
-                       
+                        
